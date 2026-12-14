@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage | More Than a Name</title>
+
+<meta name="description" content="Discover the women behind Istanbul's streets, mosques and cultural landmarks through original photography, history and storytelling.">
+<meta name="author" content="Heritage Project">
+<meta name="robots" content="index, follow">
+
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Heritage Logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="small-title">A PHOTOGRAPHIC ARCHIVE OF ISTANBUL</p>
+
+                <h1 class="heritage-title">
+                    <span class="her-part shimmer">Her</span><span>itage</span>
+                </h1>
+
+                <h2 class="site-subtitle">More Than a Name.</h2>
+
+                <p class="hero-quote">
+                    Her name is written into the city. Her legacy lives within it.
+                </p>
+
+                <p class="hero-description">
+                    Across Istanbul, the names of remarkable women live on through streets, parks, cultural centers, and public buildings. Yet the stories behind these names often remain unnoticed.
+
+                    Through photography and storytelling, we invite you to rediscover these women and their legacies.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#stories" class="primary-button">Discover Their Stories</a>
+                    <a href="gallery.html" class="secondary-button">Explore the Gallery</a>
+                </div>
+            </div>
+
+           <div class="hero-photo">
+    <img src="images/setaret/setaret-1.jpeg" alt="Istanbul">
+</div>
+        </section>
+
+        <section class="project-introduction">
+            <p class="small-title">
+                THE PURPOSE OF <span class="site-name">Heritage</span>
+            </p>
+            <h2>Behind Every Name,<br><em>There Is a Story.</em></h2>
+            <div class="decorative-line"></div>
+            <div class="introduction-text">
+                <div>
+                    <p>
+                        The names we encounter in our everyday lives are more than simple geographical references. Streets, parks, and public buildings are often named after individuals whose lives have left a meaningful impact on society. These places become a part of our collective memory.
+                    </p>
+
+                    <p>
+                        Throughout history, women have made significant contributions to education, science, literature, art, and social development. However, their achievements have not always received the recognition they deserve.
+                    </p>
+
+                    <p>
+                        We often walk past places named after women without knowing who they were, what they achieved, or why their names were chosen. Heritage invites us to look beyond these familiar names and discover their stories.
+                    </p>
+                </div>
+
+                <div>
+                    <p>
+                        Istanbul offers a unique perspective on the relationship between urban spaces and historical memory. Its streets, neighborhoods, parks, and cultural institutions reflect different periods of the city's history.
+                    </p>
+
+                    <p>
+                        Through photography, this project connects physical places with personal and historical memories. Each photograph becomes an opportunity to explore the relationship between a location and the woman whose name it carries.
+                    </p>
+
+                    <p>
+                        Remembering these women means preserving a part of our shared history. By discovering their lives and contributions, we hope to encourage greater awareness of women's place in the cultural memory of Istanbul.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="stories" class="stories">
+            <p class="small-title">THE HISTORICAL ARCHIVE</p>
+            <h2>The Women Behind the Names</h2>
+            <p>Discover the remarkable lives behind the names we encounter every day.</p>
+
+            <div class="decorative-line"></div>
+
+            <div class="search-filters">
+                <input type="text" id="searchInput"
+                       placeholder="Search by name..."
+                       aria-label="Search by name">
+
+                <div class="filter-options">
+                    <select id="districtFilter" aria-label="District">
+                        <option value="all">All Districts</option>
+                    </select>
+                    <select id="locationFilter" aria-label="Location type">
+                        <option value="all">All Location Types</option>
+                    </select>
+                    <button id="clearFilters">Clear Filters</button>
+                </div>
+                <p id="resultCount"></p>
+            </div>
+
+            <div id="storyList"></div>
+        </section>
+        <section class="gallery-preview">
+            <p class="small-title">THROUGH THE LENS</p>
+            <h2>Fragments of Istanbul</h2>
+            <p>A visual journey through places, names, and memories.</p>
+
+            <div class="preview-grid">
+                <div class="preview-item">
+                    <div class="preview-photo">
+                        <img src="images/bezmigul-dilber/photo-2.jpeg"
+                             alt="Bezmigül Dilber Hanım Mansion">
+                    </div>
+                    <p>Bezmigül Dilber Hanım Mansion</p>
+                </div>
+                <div class="preview-item">
+                    <div class="preview-photo">
+                        <img src="images/mihrimah-sultan/photo-2.jpeg"
+                             alt="Mihrimah Sultan Library">
+                    </div>
+                    <p>Mihrimah Sultan Library</p>
+                </div>
+                <div class="preview-item">
+                    <div class="preview-photo">
+                        <img src="images/serce-hatun/photo-3.jpeg"
+                             alt="Serçe Hatun Mosque">
+                    </div>
+                    <p>Serçe Hatun Mosque</p>
+                </div>
+            </div>
+
+            <a href="gallery.html" class="primary-button">View Full Gallery</a>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2 class="site-name">Heritage</h2>
+                <h3 class="site-subtitle">More Than a Name.</h3>
+
+                <p>
+                    A photographic archive dedicated to the women whose names live on through Istanbul.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 <span class="site-name">Heritage</span>. All rights reserved.</p>
+            <p>Istanbul, Türkiye</p>
+        </div>
+    </footer>
+    <button id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="backtotop.js"></script>
+    <script src="reveal.js"></script>
+</body>
+</html>
